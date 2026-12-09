@@ -1,0 +1,219 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-gv-navy: #080D24;
+  --color-gv-surface: #151B3D;
+  --color-gv-surface-hover: #1B234E;
+  --color-gv-indigo: #4F46E5;
+  --color-gv-sky: #38BDF8;
+  --color-gv-electric: #0EA5E9;
+  --color-gv-ice: #BAE6FD;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    background-color: #080D24;
+    color: #FFFFFF;
+    font-family: var(--font-sans);
+    letter-spacing: 0.01em;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+/* Subtle custom scrollbars matching deep navy & indigo palette */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #080D24;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(79, 70, 229, 0.45);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(56, 189, 248, 0.6);
+}
+
+/* Futuristic electric blue send button & active surface glow */
+.gv-glow-primary {
+  box-shadow: 0 0 24px -4px rgba(14, 165, 233, 0.55), 0 0 12px -2px rgba(79, 70, 229, 0.45);
+}
+.gv-glow-primary:hover {
+  box-shadow: 0 0 32px -2px rgba(56, 189, 248, 0.72), 0 0 16px 0px rgba(79, 70, 229, 0.55);
+}
+.gv-glow-subtle {
+  box-shadow: 0 10px 30px -12px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(56, 189, 248, 0.14);
+}
+.gv-input-glow:focus-within {
+  box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.5), 0 0 28px -8px rgba(14, 165, 233, 0.4);
+}
+
+/* Rich Markdown styling for GameVerse AI chat responses */
+.gv-markdown {
+  color: #F8FAFC;
+  font-size: 0.95rem;
+  line-height: 1.68;
+}
+.gv-markdown > *:first-child {
+  margin-top: 0;
+}
+.gv-markdown > *:last-child {
+  margin-bottom: 0;
+}
+.gv-markdown h1,
+.gv-markdown h2,
+.gv-markdown h3,
+.gv-markdown h4 {
+  font-family: var(--font-display);
+  color: #FFFFFF;
+  font-weight: 700;
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+  letter-spacing: -0.01em;
+}
+.gv-markdown h2 {
+  font-size: 1.15rem;
+  color: #BAE6FD;
+}
+.gv-markdown h3 {
+  font-size: 1.02rem;
+  color: #38BDF8;
+}
+.gv-markdown p {
+  margin-top: 0.6rem;
+  margin-bottom: 0.6rem;
+}
+.gv-markdown strong {
+  color: #FFFFFF;
+  font-weight: 600;
+}
+.gv-markdown ul,
+.gv-markdown ol {
+  margin-top: 0.5rem;
+  margin-bottom: 0.75rem;
+  padding-left: 1.35rem;
+}
+.gv-markdown ul {
+  list-style-type: disc;
+}
+.gv-markdown ol {
+  list-style-type: decimal;
+}
+.gv-markdown li {
+  margin-top: 0.25rem;
+  margin-bottom: 0.25rem;
+}
+.gv-markdown li::marker {
+  color: #38BDF8;
+}
+.gv-markdown code {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  background: rgba(8, 13, 36, 0.85);
+  border: 1px solid rgba(56, 189, 248, 0.2);
+  color: #BAE6FD;
+  padding: 0.12rem 0.38rem;
+  border-radius: 0.375rem;
+}
+.gv-markdown pre {
+  background: #080D24;
+  border: 1px solid rgba(79, 70, 229, 0.35);
+  border-radius: 0.75rem;
+  padding: 0.9rem 1rem;
+  overflow-x: auto;
+  margin: 0.85rem 0;
+}
+.gv-markdown pre code {
+  background: transparent;
+  border: none;
+  padding: 0;
+  font-size: 0.84rem;
+}
+.gv-markdown table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.9rem 0;
+  font-size: 0.875rem;
+  overflow: hidden;
+  border-radius: 0.75rem;
+  border: 1px solid rgba(56, 189, 248, 0.2);
+}
+.gv-markdown thead {
+  background: rgba(79, 70, 229, 0.28);
+}
+.gv-markdown th {
+  font-family: var(--font-display);
+  font-weight: 600;
+  text-align: left;
+  padding: 0.65rem 0.85rem;
+  color: #FFFFFF;
+  border-bottom: 1px solid rgba(56, 189, 248, 0.22);
+}
+.gv-markdown td {
+  padding: 0.6rem 0.85rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  color: #E2E8F0;
+  font-variant-numeric: tabular-nums;
+}
+.gv-markdown tr:last-child td {
+  border-bottom: none;
+}
+.gv-markdown tbody tr:hover {
+  background: rgba(56, 189, 248, 0.06);
+}
+.gv-markdown a {
+  color: #38BDF8;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.gv-markdown a:hover {
+  color: #BAE6FD;
+}
+.gv-markdown hr {
+  border-color: rgba(56, 189, 248, 0.16);
+  margin: 1rem 0;
+}
+
+/* Smooth typing indicator bounce */
+@keyframes gvDotPulse {
+  0%, 80%, 100% {
+    transform: translateY(0);
+    opacity: 0.35;
+  }
+  40% {
+    transform: translateY(-4px);
+    opacity: 1;
+  }
+}
+.gv-typing-dot {
+  animation: gvDotPulse 1.2s infinite ease-in-out;
+}
+.gv-typing-dot:nth-child(2) {
+  animation-delay: 0.16s;
+}
+.gv-typing-dot:nth-child(3) {
+  animation-delay: 0.32s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gv-typing-dot {
+    animation: none;
+    opacity: 0.8;
+  }
+}

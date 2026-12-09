@@ -1,0 +1,6 @@
+{
+  "name": "GameVerse AI",
+  "description": "Your ultimate futuristic gaming companion for game recommendations, esports insights, winning strategies, PC setup optimization, and interactive gaming quizzes. PLAY SMART. LEVEL UP. GAME ON!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
