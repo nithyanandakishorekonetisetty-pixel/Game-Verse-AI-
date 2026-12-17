@@ -1,0 +1,6 @@
+{
+  "name": "GAMEVERSE AI",
+  "description": "GAMEVERSE AI — Your Ultimate AI Gaming Companion for strategy, game discovery, hardware setups, and esports mastery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
